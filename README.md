@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Azzam Hudiya</h1>
 <h3 align="center">A passionate developer who loves WebDev & Cybersecurity</h3>
 
-- 🔭 I’m currently working on [JagoCyber](https://jagocyber.com)
+- 🔭 I’m currently working on [Khwarizmi](https://khwarizmi.co.id)
 
 - 👯 I’m looking to collaborate on [LinkedIn](https://linkedin.com/in/azzamhaer)
 
